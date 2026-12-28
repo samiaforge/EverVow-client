@@ -74,14 +74,13 @@ const profilePath =
 
   return (
     <nav
-  className={`absolute top-5 left-1/2 z-50 w-[calc(100%-2rem)] max-w-5xl -translate-x-1/2 rounded-2xl border border-white/40 bg-white/65 shadow-lg backdrop-blur-xl ${
-    isHomePage
-      ? "absolute inset-x-0 top-0 z-50 bg-transparent"
-      : "relative z-50 bg-[#F8F3EB] shadow-sm"
-  }`}
->
-    
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 md:px-8 lg:px-12">
+      className={
+        isHomePage
+          ? "absolute top-5 left-1/2 z-50 w-[calc(100%-2rem)] max-w-5xl -translate-x-1/2 rounded-2xl border border-white/40 bg-white/65 shadow-lg backdrop-blur-xl"
+          : "relative z-50 w-full bg-[#F8F3EB] shadow-sm"
+      }
+    >
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-2 md:px-8 lg:px-12">
         {/* Logo */}
         <Link href="/" className="flex items-center">
           <Image
