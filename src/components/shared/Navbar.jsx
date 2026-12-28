@@ -74,7 +74,7 @@ const profilePath =
 
   return (
     <nav
-  className={`bg-white/70 backdrop-blur-xl border border-white/50 shadow-sm ${
+  className={`absolute top-5 left-1/2 z-50 w-[calc(100%-2rem)] max-w-5xl -translate-x-1/2 rounded-2xl border border-white/40 bg-white/65 shadow-lg backdrop-blur-xl ${
     isHomePage
       ? "absolute inset-x-0 top-0 z-50 bg-transparent"
       : "relative z-50 bg-[#F8F3EB] shadow-sm"
