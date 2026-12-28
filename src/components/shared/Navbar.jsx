@@ -80,7 +80,11 @@ const profilePath =
           : "relative z-50 w-full bg-[#F8F3EB] shadow-sm"
       }
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8 lg:px-12">
+      <div
+        className={`mx-auto flex max-w-7xl items-center justify-between px-5 md:px-8 lg:px-12 ${
+          isHomePage ? "py-1" : "py-2"
+        }`}
+      >
         {/* Logo */}
         <Link href="/" className="flex items-center">
           <Image
