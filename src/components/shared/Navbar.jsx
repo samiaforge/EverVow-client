@@ -74,11 +74,11 @@ const profilePath =
 
   return (
     <nav
-  className={`${
+  className={`bg-white/70 backdrop-blur-xl border border-white/50 shadow-sm ${
     isHomePage
-      ? "absolute top-0 left-0 z-50 bg-transparent"
+      ? "absolute inset-x-0 top-0 z-50 bg-transparent"
       : "relative z-50 bg-[#F8F3EB] shadow-sm"
-  } w-full transition-colors duration-300`}
+  }`}
 >
     
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 md:px-8 lg:px-12">
