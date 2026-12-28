@@ -82,7 +82,7 @@ const profilePath =
     >
       <div
         className={`mx-auto flex max-w-7xl items-center justify-between px-5 md:px-8 lg:px-12 ${
-          isHomePage ? "py-1" : "py-2"
+          isHomePage ? "py-1" : "py-4"
         }`}
       >
         {/* Logo */}
