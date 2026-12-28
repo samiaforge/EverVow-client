@@ -4,9 +4,9 @@ import Link from "next/link";
 
 const HeroBanner = () => {
   return (
-    <section className="relative -mt-[88px] min-h-[calc(85vh+84px)] overflow-hidden md:min-h-[calc(100vh+84px)]">
+    <section className="relative min-h-screen bg-cover bg-center">
 
-      {/* Background Image */}
+      
       
 {/* Background Image */}
 
